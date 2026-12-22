@@ -110,6 +110,10 @@ The first two need no internet.
 
 A new skill must beat Claude without it on a real task. Bring the comparison. Original text only, no private data, scripts from the standard library, a test for every script.
 
+## Support
+
+Norvale Skills is free and stays free. If it saved you time, you can [support its development](https://towsef.gumroad.com/l/vakwnl) with any amount. Reporting a problem or sharing what worked helps just as much.
+
 ## License
 
 [MIT](LICENSE) © Norvale Studio
