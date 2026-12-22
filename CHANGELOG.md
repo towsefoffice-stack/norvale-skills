@@ -59,11 +59,14 @@ One version now covers the whole repository. The two changelogs that lived insid
 - `check_url` returns `state` in place of `live`.
 - `mcp/test_client.py` is replaced by `tests/` (offline) and `mcp/live_check.py`.
 
+### Verified on GitHub, 22 December 2026
+
+- All tests pass on Linux, Windows and macOS, with Python 3.10 and 3.13.
+- All ten research server tools answered in one live run. Search, suggestions and trends are unofficial and may still be refused another day.
+
 ### Not verified
 
-- The research server's live calls. The build environment had no internet access, so parsing was tested against local pages and recorded formats. Run `live_check.py`.
-- The hook inside a running Claude Code session. Its input and output follow the published format and are tested directly.
-- Windows and macOS. The workflow is included and has not run yet.
+- The approval hook inside a running Claude Code session. Its input and output follow the published format and are tested directly.
 - Whether the skills help in long-running use. See the test under Added.
 
 ## 1.0.0 (2026-12-22)
