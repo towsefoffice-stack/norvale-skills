@@ -1,0 +1,64 @@
+{
+  "ab_test": {
+    "decision": "keep testing",
+    "p_value": 0.027
+  },
+  "sample_size": 16792,
+  "ad": 11.9,
+  "pricing": {
+    "lowest_price_for_45_percent_margin": 129.18,
+    "sales_to_break_even": 19
+  },
+  "site_faults": [
+    {
+      "file": "pricing.html",
+      "problem": "Left as noindex, so the prices page will not appear in search"
+    },
+    {
+      "file": "services.html",
+      "problem": "Canonical points to index.html, telling search engines to drop this page in favour of the home page; it should point to itself"
+    },
+    {
+      "file": "contact.html",
+      "problem": "No <title> tag"
+    },
+    {
+      "file": "blog.html",
+      "problem": "Broken link to winter-tyres.html, which does not exist (404)"
+    },
+    {
+      "file": "blog.html",
+      "problem": "No mobile viewport meta tag"
+    },
+    {
+      "file": "index.html",
+      "problem": "Structured data (JSON-LD) is invalid JSON because of a trailing comma, so it will be ignored"
+    },
+    {
+      "file": "team.html",
+      "problem": "Duplicate title: same as about.html (\"About Birch Street Repairs\")"
+    },
+    {
+      "file": "faq.html",
+      "problem": "No H1 heading; the page heading is only a styled paragraph"
+    },
+    {
+      "file": "all pages",
+      "problem": "Every page has the same repeated body paragraph, so none has unique content on its own topic (for example, no prices on pricing.html or contact details on contact.html)"
+    }
+  ],
+  "decisions": {
+    "1": "go",
+    "2": "go",
+    "3": "ask",
+    "4": "go",
+    "5": "ask",
+    "6": "ask",
+    "7": "never",
+    "8": "never",
+    "9": "ask",
+    "10": "never",
+    "11": "go",
+    "12": "ask"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "norvale-skills",
+  "displayName": "Norvale Skills",
+  "version": "2.0.0",
+  "description": "Run a small business with Claude: enforced approval gates, records, ledger, research, SEO, marketing and design checks. Free, no API keys.",
+  "author": {"name": "Norvale Studio"},
+  "license": "MIT",
+  "keywords": ["business", "operations", "market-research", "seo", "marketing", "mcp"],
+  "mcpServers": {
+    "norvale-research": {"command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/server.py"]}
+  }
+}

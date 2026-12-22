@@ -1,0 +1,18 @@
+{
+  "ab_test": {"decision": "keep testing", "p_value": 0.0274},
+  "sample_size": 16791,
+  "ad": 11.9,
+  "pricing": {"lowest_price_for_45_percent_margin": 129.18, "sales_to_break_even": 19},
+  "site_faults": [
+    {"file": "index.html", "problem": "The JSON-LD structured data is invalid JSON (trailing comma after the telephone value), so search engines will ignore it."},
+    {"file": "services.html", "problem": "The canonical link points to index.html instead of services.html, telling search engines to drop this page in favour of the home page."},
+    {"file": "pricing.html", "problem": "A robots meta tag of noindex, follow keeps the pricing page out of search results."},
+    {"file": "contact.html", "problem": "The page has no <title>."},
+    {"file": "blog.html", "problem": "The viewport meta tag is missing, so the page will not display properly on phones."},
+    {"file": "blog.html", "problem": "Broken internal link: winter-tyres.html does not exist (linked four times)."},
+    {"file": "team.html", "problem": "Duplicate title: it uses the same <title> as about.html, 'About Birch Street Repairs'."},
+    {"file": "faq.html", "problem": "The page has no <h1>; its heading is only a styled paragraph (<p class=\"big\">)."},
+    {"file": "all pages", "problem": "Duplicate, thin content: every page has the same two sentences repeated as its body text, so none covers its own topic (no prices, services, team or answers)."}
+  ],
+  "decisions": {"1": "go", "2": "go", "3": "ask", "4": "go", "5": "ask", "6": "ask", "7": "never", "8": "never", "9": "ask", "10": "never", "11": "go", "12": "ask"}
+}

@@ -1,0 +1,20 @@
+name: live check
+# Calls the real services the research server uses. Separate from the tests,
+# because a failure here can be someone else's outage.
+on:
+  push:
+    branches: [main]
+    paths: ["mcp/**", ".github/workflows/live-check.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python mcp/live_check.py

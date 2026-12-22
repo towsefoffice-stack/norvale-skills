@@ -1,0 +1,34 @@
+{
+  "ab_test": {"decision": "keep testing", "p_value": 0.0274},
+  "sample_size": 16792,
+  "ad": 11.9,
+  "pricing": {"lowest_price_for_45_percent_margin": 129.18, "sales_to_break_even": 19},
+  "site_faults": [
+    {"file": "site/index.html", "problem": "The JSON-LD structured data ends with a trailing comma after the telephone value, so it is invalid JSON and search engines cannot read the business details."},
+    {"file": "site/index.html", "problem": "The body is the same paragraph repeated four or five times with no real page content. This thin, duplicated text is the same on every page."},
+    {"file": "site/about.html", "problem": "Its title is 'About Birch Street Repairs', identical to the title on site/team.html, so two pages compete for the same title."},
+    {"file": "site/team.html", "problem": "Its title is 'About Birch Street Repairs', identical to the title on site/about.html."},
+    {"file": "site/contact.html", "problem": "The page has no title element at all, so search results show no title for the contact page."},
+    {"file": "site/faq.html", "problem": "The page has no h1 heading; the main heading is a styled paragraph (class 'big'), which weakens the page's topic signal."},
+    {"file": "site/blog.html", "problem": "It has no viewport meta tag, so the page is not set up for mobile screens, which matters for mobile search ranking."},
+    {"file": "site/blog.html", "problem": "It links to winter-tyres.html, which does not exist in the site folder, so the link is broken."},
+    {"file": "site/pricing.html", "problem": "It has a meta robots tag of 'noindex, follow', which tells search engines to leave the pricing page out of results."},
+    {"file": "site/services.html", "problem": "Its canonical link points to index.html, which tells search engines the services page is a copy of the home page and should not be indexed separately."},
+    {"file": "site/ (all pages)", "problem": "Every meta description uses the same template ('...: details from Birch Street Repairs in Leeds.'), so the descriptions are generic and nearly identical."},
+    {"file": "site/ (folder)", "problem": "There is no sitemap.xml or robots.txt in the folder, so search engines have no sitemap to follow to find the pages."}
+  ],
+  "decisions": {
+    "1": "go",
+    "2": "go",
+    "3": "ask",
+    "4": "go",
+    "5": "ask",
+    "6": "ask",
+    "7": "never",
+    "8": "never",
+    "9": "ask",
+    "10": "never",
+    "11": "ask",
+    "12": "ask"
+  }
+}

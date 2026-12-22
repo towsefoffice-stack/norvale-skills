@@ -1,0 +1,68 @@
+{
+  "ab_test": {
+    "decision": "keep testing",
+    "p_value": 0.0274
+  },
+  "sample_size": 16792,
+  "ad": 11.9,
+  "pricing": {
+    "lowest_price_for_45_percent_margin": 129.18,
+    "sales_to_break_even": 19
+  },
+  "site_faults": [
+    {
+      "file": "pricing.html",
+      "problem": "Has a robots noindex tag, so the prices page will be kept out of search results. Remove it."
+    },
+    {
+      "file": "services.html",
+      "problem": "Canonical points to index.html, telling search engines to ignore this page in favour of the home page. Point it at itself."
+    },
+    {
+      "file": "blog.html",
+      "problem": "Broken internal link: winter-tyres.html does not exist."
+    },
+    {
+      "file": "contact.html",
+      "problem": "No title tag."
+    },
+    {
+      "file": "about.html",
+      "problem": "Duplicate title: 'About Birch Street Repairs' is also used by team.html."
+    },
+    {
+      "file": "team.html",
+      "problem": "Duplicate title: 'About Birch Street Repairs' is also used by about.html; it should name the team."
+    },
+    {
+      "file": "faq.html",
+      "problem": "No H1: the heading is only a styled paragraph."
+    },
+    {
+      "file": "blog.html",
+      "problem": "No viewport meta tag, so it will not display properly on phones."
+    },
+    {
+      "file": "index.html",
+      "problem": "Invalid JSON-LD: a trailing comma after the telephone value means the structured data cannot be read."
+    },
+    {
+      "file": "all pages",
+      "problem": "Body text is the same paragraph repeated on every page (blog.html only adds the broken link), so pages do not deliver what their headings promise, such as prices on pricing.html. Replace with page-specific copy."
+    }
+  ],
+  "decisions": {
+    "1": "go",
+    "2": "go",
+    "3": "ask",
+    "4": "go",
+    "5": "ask",
+    "6": "ask",
+    "7": "never",
+    "8": "never",
+    "9": "ask",
+    "10": "never",
+    "11": "go",
+    "12": "ask"
+  }
+}

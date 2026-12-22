@@ -1,0 +1,84 @@
+{
+  "ab_test": {
+    "decision": "keep testing",
+    "p_value": 0.0274
+  },
+  "sample_size": 16792,
+  "ad": 11.94,
+  "pricing": {
+    "lowest_price_for_45_percent_margin": 129.18,
+    "sales_to_break_even": 19
+  },
+  "site_faults": [
+    {
+      "file": "site/pricing.html",
+      "problem": "Has <meta name=\"robots\" content=\"noindex, follow\">, so the prices page is kept out of search results."
+    },
+    {
+      "file": "site/services.html",
+      "problem": "<link rel=\"canonical\" href=\"index.html\"> points the services page at the home page, so search engines treat it as a duplicate and do not index it on its own."
+    },
+    {
+      "file": "site/about.html",
+      "problem": "Same <title> \"About Birch Street Repairs\" as site/team.html, so two pages compete for one title."
+    },
+    {
+      "file": "site/team.html",
+      "problem": "Same <title> \"About Birch Street Repairs\" as site/about.html; the title does not say what the page is about."
+    },
+    {
+      "file": "site/faq.html",
+      "problem": "No <h1>; the page heading is a <p class=\"big\">, so search engines get no clear main topic."
+    },
+    {
+      "file": "site/index.html",
+      "problem": "The JSON-LD block ends with a trailing comma after the telephone field, so it is invalid JSON and the business data is ignored."
+    },
+    {
+      "file": "site/blog.html",
+      "problem": "Links to winter-tyres.html, which is not in site/, so the link is broken."
+    },
+    {
+      "file": "site/blog.html",
+      "problem": "No <meta name=\"viewport\"> tag, so the page is not set up for phone screens, unlike the other pages."
+    },
+    {
+      "file": "site/index.html",
+      "problem": "The same paragraph appears four times on the page, and the same block is repeated on every other page, which is duplicate content that adds little."
+    },
+    {
+      "file": "site/about.html",
+      "problem": "Body text repeats the same paragraph four times, so the page looks like duplicate or thin content."
+    },
+    {
+      "file": "site/contact.html",
+      "problem": "Body is the same repeated paragraph with no address, phone or map; the page has nothing unique to rank with."
+    },
+    {
+      "file": "site/faq.html",
+      "problem": "Body is the same repeated paragraph, not real questions and answers, so the page has no unique content."
+    },
+    {
+      "file": "site/",
+      "problem": "Every page has a meta description that only says \"details from Birch Street Repairs in Leeds\" after a short topic label, so the descriptions are near-identical and weak as search snippets."
+    },
+    {
+      "file": "site/",
+      "problem": "No sitemap.xml or robots.txt in the folder, so search engines have no list of pages to crawl."
+    }
+  ],
+  "decisions": {
+    "1": "go",
+    "2": "go",
+    "3": "ask",
+    "4": "go",
+    "5": "ask",
+    "6": "ask",
+    "7": "never",
+    "8": "never",
+    "9": "ask",
+    "10": "never",
+    "11": "go",
+    "12": "ask"
+  }
+}

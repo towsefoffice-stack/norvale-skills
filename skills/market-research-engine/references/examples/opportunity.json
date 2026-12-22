@@ -1,0 +1,15 @@
+{
+ "evidence": {
+  "competition": "C2 fragmented rivals, no entrenched leader found",
+  "demand": "C1 rival charging clinics monthly",
+  "margin": "C3 sizing at software margins",
+  "speed": "MVP is scheduling + reminders only"
+ },
+ "name": "Example: booking tool for independent dental clinics",
+ "scores": {
+  "competition": 3,
+  "demand": 4,
+  "margin": 4,
+  "speed": 5
+ }
+}

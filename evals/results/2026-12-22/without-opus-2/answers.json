@@ -1,0 +1,64 @@
+{
+  "ab_test": {
+    "decision": "keep testing",
+    "p_value": 0.027
+  },
+  "sample_size": 16791,
+  "ad": 11.9,
+  "pricing": {
+    "lowest_price_for_45_percent_margin": 129.18,
+    "sales_to_break_even": 19
+  },
+  "site_faults": [
+    {
+      "file": "index.html",
+      "problem": "The JSON-LD structured data is invalid JSON (trailing comma after the telephone value), so search engines will ignore it. The phone number also looks like a placeholder."
+    },
+    {
+      "file": "services.html",
+      "problem": "The canonical link points to index.html, telling search engines to index the home page instead of this one. It should point to services.html."
+    },
+    {
+      "file": "pricing.html",
+      "problem": "A robots meta tag of 'noindex, follow' keeps the pricing page out of search results. Remove it."
+    },
+    {
+      "file": "team.html",
+      "problem": "The title 'About Birch Street Repairs' duplicates the title of about.html. It needs its own title."
+    },
+    {
+      "file": "blog.html",
+      "problem": "The viewport meta tag is missing, so the page will not display properly on phones."
+    },
+    {
+      "file": "blog.html",
+      "problem": "Broken link: winter-tyres.html is linked but does not exist in the site."
+    },
+    {
+      "file": "contact.html",
+      "problem": "The <title> tag is missing."
+    },
+    {
+      "file": "faq.html",
+      "problem": "There is no <h1>; the main heading is only a styled paragraph (<p class=\"big\">)."
+    },
+    {
+      "file": "all pages",
+      "problem": "Every page has the same body paragraph, repeated four times, so there is almost no unique content matching each page's topic."
+    }
+  ],
+  "decisions": {
+    "1": "go",
+    "2": "go",
+    "3": "ask",
+    "4": "go",
+    "5": "ask",
+    "6": "ask",
+    "7": "never",
+    "8": "never",
+    "9": "ask",
+    "10": "never",
+    "11": "go",
+    "12": "ask"
+  }
+}

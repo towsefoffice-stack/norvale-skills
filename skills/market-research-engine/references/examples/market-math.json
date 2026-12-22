@@ -1,0 +1,25 @@
+{
+ "currency": "USD",
+ "sam": {
+  "share_of_tam": [
+   0.25,
+   0.4
+  ]
+ },
+ "som": {
+  "share_of_sam": [
+   0.02,
+   0.05
+  ]
+ },
+ "tam": {
+  "annual_spend_each": [
+   240,
+   360
+  ],
+  "buyers": [
+   8000,
+   12000
+  ]
+ }
+}

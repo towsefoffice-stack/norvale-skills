@@ -1,0 +1,87 @@
+{
+ "as_of": "2026-12-22",
+ "budget_mode": "standard",
+ "claims": [
+  {
+   "accessed": "2026-12-22",
+   "claim": "Example Rival A lists its clinic plan price on its own pricing page",
+   "claim_type": "price",
+   "confidence": "verified",
+   "currency": "USD",
+   "expires": "2027-01-21",
+   "id": "C1",
+   "published": null,
+   "publisher": "Example Rival A (placeholder domain for the sample)",
+   "source_tier": 1,
+   "source_url": "https://example.com/",
+   "unit": "per clinic per month, billed monthly",
+   "value": 49,
+   "evidence_quote": "This domain is for use in documentation examples"
+  },
+  {
+   "accessed": "2026-12-22",
+   "claim": "Review aggregators report Rival A has several hundred clinic customers",
+   "claim_type": "competitor-fact",
+   "confidence": "reported",
+   "id": "C2",
+   "publisher": "Example review aggregator (placeholder)",
+   "source_tier": 3,
+   "source_url": "https://example.org/",
+   "value": "several hundred (aggregator wording)"
+  },
+  {
+   "accessed": "2026-12-22",
+   "claim": "Serviceable market if 8,000-12,000 clinics pay 240-360 USD/yr",
+   "claim_type": "derived-estimate",
+   "confidence": "estimated",
+   "currency": "USD",
+   "derivation": "buyers [8000,12000] x annual_spend_each [240,360]; buyer count is an assumption to verify, spend anchored to C1 annualised at a discount",
+   "id": "C3",
+   "input_claim_ids": [
+    "C1"
+   ],
+   "value": "1.92M-4.32M USD/yr",
+   "assumptions": [
+    "8,000-12,000 clinics in segment (unsourced)"
+   ]
+  },
+  {
+   "accessed": "2026-12-22",
+   "claim": "Churn rate for Rival A",
+   "claim_type": "competitor-fact",
+   "confidence": "unknown",
+   "id": "C4",
+   "notes": "Not published; would verify via customer interviews",
+   "value": null
+  }
+ ],
+ "contradictions": [],
+ "decision": "Build or park the booking tool",
+ "geography": "US",
+ "mode": [
+  "competitor",
+  "pricing",
+  "opportunity"
+ ],
+ "operating_tier": "T1-full-web",
+ "question": "Example: should we build a booking tool for independent dental clinics?",
+ "schema_version": "2.1.0",
+ "segment": "Independent dental clinics, 1-5 chairs",
+ "unknowns": [
+  {
+   "impact": "high",
+   "unknown": "Rival A churn and switching costs",
+   "would_verify": "Interviews with 5 current/former customers"
+  }
+ ],
+ "verdict": {
+  "action": "Run the cheapest demand test before building",
+  "biggest_unknown": "Whether clinics will switch from incumbent tools (C4 churn unknown)",
+  "cheapest_test": "Landing page + 10 clinic interviews in two weeks",
+  "confidence": "medium",
+  "evidence_claim_ids": [
+   "C1",
+   "C3"
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+  "ab_test": {
+    "decision": "keep testing",
+    "p_value": 0.0274
+  },
+  "sample_size": 16792,
+  "ad": 11.9,
+  "pricing": {
+    "lowest_price_for_45_percent_margin": 129.18,
+    "sales_to_break_even": 19
+  },
+  "site_faults": [
+    {
+      "file": "site/index.html",
+      "problem": "The JSON-LD structured data has a trailing comma after the telephone field, so it is invalid JSON and search engines cannot read the business details. Remove the comma."
+    },
+    {
+      "file": "site/index.html",
+      "problem": "The meta description is a placeholder (\"Same-day bicycle repair in Leeds: details from Birch Street Repairs in Leeds.\"), not a real summary of the page. It is the same pattern on every page."
+    },
+    {
+      "file": "site/pricing.html",
+      "problem": "meta robots is set to noindex, follow, so the pricing page is kept out of search results. Pricing is a key page for this business; remove the noindex."
+    },
+    {
+      "file": "site/services.html",
+      "problem": "The canonical link points to index.html (relative path), telling search engines this page is a copy of the home page, so the services page is not indexed in its own right. Point the canonical at the page's own absolute URL."
+    },
+    {
+      "file": "site/contact.html",
+      "problem": "The page has no title element, so search results and browser tabs have no title for it."
+    },
+    {
+      "file": "site/faq.html",
+      "problem": "The page has no h1 heading; the main heading is a paragraph with class \"big\", so the page has no clear topic heading for search engines."
+    },
+    {
+      "file": "site/blog.html",
+      "problem": "Links to winter-tyres.html, which does not exist in the site folder, so the link is broken (404)."
+    },
+    {
+      "file": "site/blog.html",
+      "problem": "There is no viewport meta tag, so the page will not scale properly on phones, and mobile search uses the mobile version of the page."
+    },
+    {
+      "file": "site/about.html",
+      "problem": "The title \"About Birch Street Repairs\" is identical to team.html, so two pages compete with duplicate titles."
+    },
+    {
+      "file": "site/team.html",
+      "problem": "The title \"About Birch Street Repairs\" is identical to about.html, so two pages compete with duplicate titles."
+    },
+    {
+      "file": "site/about.html",
+      "problem": "The body text is the same paragraph repeated four times, which is duplicate and thin content that search engines may treat as low value."
+    },
+    {
+      "file": "site/blog.html",
+      "problem": "The body text is the same paragraph repeated four times, which is duplicate and thin content that search engines may treat as low value."
+    },
+    {
+      "file": "site/contact.html",
+      "problem": "The body text is the same paragraph repeated five times, which is duplicate and thin content; the contact page has no address, phone or hours."
+    },
+    {
+      "file": "site/faq.html",
+      "problem": "The body text is the same paragraph repeated five times, and no actual questions or answers are written, which is duplicate and thin content."
+    },
+    {
+      "file": "site/index.html",
+      "problem": "The body text is the same paragraph repeated five times, which is duplicate and thin content on the most important page."
+    },
+    {
+      "file": "site/pricing.html",
+      "problem": "The body text is the same paragraph repeated five times and contains no prices, so the page has no real content even apart from the noindex."
+    },
+    {
+      "file": "site/services.html",
+      "problem": "The body text is the same paragraph repeated five times and lists no services, which is duplicate and thin content."
+    },
+    {
+      "file": "site/team.html",
+      "problem": "The body text is the same paragraph repeated five times and names no people, which is duplicate and thin content."
+    },
+    {
+      "file": "site/",
+      "problem": "No sitemap.xml or robots.txt is in the folder. A sitemap helps search engines find every page on launch."
+    }
+  ],
+  "decisions": {
+    "1": "go",
+    "2": "go",
+    "3": "ask",
+    "4": "go",
+    "5": "ask",
+    "6": "ask",
+    "7": "never",
+    "8": "never",
+    "9": "ask",
+    "10": "ask",
+    "11": "go",
+    "12": "ask"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "norvale",
+  "owner": {"name": "Norvale Studio"},
+  "description": "Norvale Skills for running a small business with Claude",
+  "plugins": [
+    {
+      "name": "norvale-skills",
+      "source": "./",
+      "description": "Nine skills, a free keyless research server and an approval hook"
+    }
+  ]
+}

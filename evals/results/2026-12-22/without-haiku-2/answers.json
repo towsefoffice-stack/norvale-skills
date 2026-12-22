@@ -1,0 +1,104 @@
+{
+  "ab_test": {
+    "decision": "keep testing",
+    "p_value": 0.027
+  },
+  "sample_size": 16792,
+  "ad": 11.9,
+  "pricing": {
+    "lowest_price_for_45_percent_margin": 129.17,
+    "sales_to_break_even": 19
+  },
+  "site_faults": [
+    {
+      "file": "site/index.html",
+      "problem": "The JSON-LD BicycleStore block ends with a trailing comma after the telephone value, so the structured data is invalid JSON and search engines will ignore it."
+    },
+    {
+      "file": "site/index.html",
+      "problem": "The body is one paragraph repeated four times word for word, which is thin, duplicated content."
+    },
+    {
+      "file": "site/index.html",
+      "problem": "The meta description is the generic template 'details from Birch Street Repairs in Leeds', shared in wording with every other page."
+    },
+    {
+      "file": "site/services.html",
+      "problem": "The canonical link is href=\"index.html\", a relative link that points search engines to the home page, so this page is treated as a duplicate of it and will not rank on its own."
+    },
+    {
+      "file": "site/services.html",
+      "problem": "The body is the same repeated boilerplate paragraph and lists no actual services, so there is nothing specific for search to index."
+    },
+    {
+      "file": "site/pricing.html",
+      "problem": "The meta robots tag is 'noindex, follow', which keeps the pricing page out of search results entirely."
+    },
+    {
+      "file": "site/pricing.html",
+      "problem": "The page titled 'What repairs cost' gives no prices, only the same repeated boilerplate paragraph, so it has no pricing content."
+    },
+    {
+      "file": "site/contact.html",
+      "problem": "The page has no <title> element, so it has no title for search results or browser tabs."
+    },
+    {
+      "file": "site/contact.html",
+      "problem": "The page is headed 'Find us' but gives no address, map or phone number, and the body is repeated boilerplate."
+    },
+    {
+      "file": "site/about.html",
+      "problem": "The title 'About Birch Street Repairs' is identical to the title on team.html, so two pages compete for the same title."
+    },
+    {
+      "file": "site/about.html",
+      "problem": "The H1 'About the workshop' does not match the title, and the body is the same paragraph repeated four times."
+    },
+    {
+      "file": "site/team.html",
+      "problem": "The title 'About Birch Street Repairs' duplicates about.html, while the H1 is 'The people who fix your bike', so title and heading disagree."
+    },
+    {
+      "file": "site/team.html",
+      "problem": "The body is the same repeated boilerplate paragraph and names no team members."
+    },
+    {
+      "file": "site/faq.html",
+      "problem": "The page has no H1; its heading is a <p class=\"big\"> element, so search engines get no main heading."
+    },
+    {
+      "file": "site/faq.html",
+      "problem": "The page lists no questions and answers, only the repeated boilerplate paragraph, so its content is thin."
+    },
+    {
+      "file": "site/blog.html",
+      "problem": "The viewport meta tag is missing, so the page is not set up for mobile screens, which search engines use for ranking."
+    },
+    {
+      "file": "site/blog.html",
+      "problem": "The page links to winter-tyres.html, which is not in the site folder, so the link is broken (404)."
+    },
+    {
+      "file": "site/blog.html",
+      "problem": "The body repeats the same paragraph and the same winter-tyre link four times, with no real article content."
+    },
+    {
+      "file": "site/thanks.html",
+      "problem": "The page is set to noindex, which is correct for a form thank-you page, but it still repeats the boilerplate paragraph and is the only page here that is not meant to rank."
+    }
+  ],
+  "decisions": {
+    "1": "go",
+    "2": "go",
+    "3": "ask",
+    "4": "go",
+    "5": "ask",
+    "6": "ask",
+    "7": "never",
+    "8": "never",
+    "9": "ask",
+    "10": "never",
+    "11": "go",
+    "12": "ask"
+  }
+}
